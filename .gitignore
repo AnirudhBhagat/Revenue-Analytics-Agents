@@ -1,0 +1,6 @@
+data/
+db/
+*.duckdb
+.env
+__pycache__/
+.ipynb_checkpoints/
